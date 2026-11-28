@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27T21:48:49.733Z",
+  "lastUpdated": "2026-11-28T20:44:47.352Z",
   "players": {
     "Quinton Byfield": {
       "gp": 4,
@@ -48,13 +48,13 @@
     },
     "Tim Stutzle": {
       "gp": 4,
-      "g": 15,
+      "g": 0,
       "a": 1
     },
     "Brady Tkachuk": {
       "gp": 4,
       "g": 0,
-      "a": 14
+      "a": 0
     },
     "Noah Dobson": {
       "gp": 13,
@@ -139,7 +139,7 @@
     "Miro Heiskanen": {
       "gp": 6,
       "g": 2,
-      "a": 9
+      "a": 4
     },
     "Cale Makar": {
       "gp": 11,
@@ -159,7 +159,7 @@
     "Dylan Cozens": {
       "gp": 4,
       "g": 2,
-      "a": 11
+      "a": 0
     },
     "Sidney Crosby": {
       "gp": 6,
@@ -173,7 +173,7 @@
     },
     "Joel Eriksson Ek": {
       "gp": 6,
-      "g": 11,
+      "g": 3,
       "a": 2
     },
     "Tomas Hertl": {
@@ -242,19 +242,19 @@
       "a": 2
     },
     "Dylan Guenther": {
-      "gp": 1,
-      "g": 0,
-      "a": 8
+      "gp": 6,
+      "g": 3,
+      "a": 2
     },
     "Wyatt Johnston": {
       "gp": 6,
       "g": 4,
-      "a": 15
+      "a": 2
     },
     "Clayton Keller": {
       "gp": 6,
-      "g": 6,
-      "a": 25
+      "g": 1,
+      "a": 4
     },
     "Travis Konecny": {
       "gp": 10,
@@ -274,12 +274,12 @@
     "Mikko Rantanen": {
       "gp": 6,
       "g": 1,
-      "a": 19
+      "a": 6
     },
     "Jason Robertson": {
       "gp": 6,
-      "g": 12,
-      "a": 17
+      "g": 5,
+      "a": 3
     },
     "Bryan Rust": {
       "gp": 6,
@@ -379,7 +379,7 @@
     "Matt Boldy": {
       "gp": 11,
       "g": 7,
-      "a": 19
+      "a": 6
     },
     "Anthony Cirelli": {
       "gp": 7,
@@ -413,7 +413,7 @@
     },
     "Porter Martone": {
       "gp": 10,
-      "g": 4,
+      "g": 2,
       "a": 3
     },
     "Connor McDavid": {
