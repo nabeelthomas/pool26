@@ -2,6 +2,174 @@
   "events": [
     {
       "type": "GOAL",
+      "player": "Artemi Panarin",
+      "team": "LAK",
+      "time": "10:00 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Brock Faber",
+      "team": "MIN",
+      "time": "10:00 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "GOAL",
+      "player": "Matt Boldy",
+      "team": "MIN",
+      "time": "10:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Mats Zuccarello",
+      "team": "LAK",
+      "time": "10:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Quinn Hughes",
+      "team": "MIN",
+      "time": "10:00 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "GOAL",
+      "player": "Shea Theodore",
+      "team": "VGK",
+      "time": "10:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Mitch Marner",
+      "team": "VGK",
+      "time": "10:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "GOAL",
+      "player": "Jack Eichel",
+      "team": "VGK",
+      "time": "10:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Dylan Guenther",
+      "team": "UTA",
+      "time": "10:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Jason Robertson",
+      "team": "DAL",
+      "time": "10:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Jason Robertson",
+      "team": "DAL",
+      "time": "10:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Mikko Rantanen",
+      "team": "DAL",
+      "time": "10:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Connor McDavid",
+      "team": "EDM",
+      "time": "8:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Evan Bouchard",
+      "team": "EDM",
+      "time": "8:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "GOAL",
+      "player": "Connor McDavid",
+      "team": "EDM",
+      "time": "8:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "GOAL",
+      "player": "Leon Draisaitl",
+      "team": "EDM",
+      "time": "8:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "GOAL",
+      "player": "Alex Tuch",
+      "team": "WSH",
+      "time": "8:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Ryan McLeod",
+      "team": "BUF",
+      "time": "8:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Jason Zucker",
+      "team": "BUF",
+      "time": "8:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Tage Thompson",
+      "team": "BUF",
+      "time": "8:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Seth Jarvis",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Artturi Lehkonen",
+      "team": "COL",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Nazem Kadri",
+      "team": "COL",
+      "time": "7:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Drake Batherson",
+      "team": "OTT",
+      "time": "7:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "GOAL",
       "player": "Dylan Guenther",
       "team": "UTA",
       "time": "9:30 PM ET",
@@ -100,13 +268,6 @@
     },
     {
       "type": "GOAL",
-      "player": "Matt Boldy",
-      "team": "MIN",
-      "time": "10:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "GOAL",
       "player": "Wyatt Johnston",
       "team": "DAL",
       "time": "9:40 PM ET",
@@ -120,32 +281,11 @@
       "pool": "Paddy"
     },
     {
-      "type": "GOAL",
-      "player": "Connor McDavid",
-      "team": "EDM",
-      "time": "8:00 PM ET",
-      "pool": "Cam"
-    },
-    {
       "type": "ASSIST",
       "player": "Ryan Nugent-Hopkins",
       "team": "EDM",
       "time": "8:00 PM ET",
       "pool": "Reiner"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Connor McDavid",
-      "team": "EDM",
-      "time": "8:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "GOAL",
-      "player": "Leon Draisaitl",
-      "team": "EDM",
-      "time": "8:00 PM ET",
-      "pool": "Cam"
     },
     {
       "type": "GOAL",
@@ -278,146 +418,6 @@
       "player": "Matt Boldy",
       "team": "MIN",
       "time": "4:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "GOAL",
-      "player": "Joel Eriksson Ek",
-      "team": "MIN",
-      "time": "4:00 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Brady Tkachuk",
-      "team": "FLA",
-      "time": "3:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "GOAL",
-      "player": "Porter Martone",
-      "team": "PHI",
-      "time": "3:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Travis Konecny",
-      "team": "PHI",
-      "time": "3:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Tim Stützle",
-      "team": "OTT",
-      "time": "3:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "GOAL",
-      "player": "Jason Robertson",
-      "team": "DAL",
-      "time": "2:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Wyatt Johnston",
-      "team": "DAL",
-      "time": "2:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Jason Robertson",
-      "team": "DAL",
-      "time": "2:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Roope Hintz",
-      "team": "DAL",
-      "time": "2:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Dylan Guenther",
-      "team": "UTA",
-      "time": "1:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Clayton Keller",
-      "team": "UTA",
-      "time": "1:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Sebastian Aho",
-      "team": "CAR",
-      "time": "12:30 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Shayne Gostisbehere",
-      "team": "CAR",
-      "time": "12:30 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Jackson Blake",
-      "team": "CAR",
-      "time": "12:30 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Leon Draisaitl",
-      "team": "EDM",
-      "time": "1:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Jackson Blake",
-      "team": "CAR",
-      "time": "1:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "GOAL",
-      "player": "Andrei Svechnikov",
-      "team": "CAR",
-      "time": "1:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Shayne Gostisbehere",
-      "team": "CAR",
-      "time": "1:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Logan Stankoven",
-      "team": "CAR",
-      "time": "1:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Connor McDavid",
-      "team": "EDM",
-      "time": "1:00 PM ET",
       "pool": "Cam"
     }
   ]
