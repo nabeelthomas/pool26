@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:22:26.800Z",
+  "lastUpdated": "2026-12-05T21:08:26.671Z",
   "players": {
     "Quinton Byfield": {
       "gp": 4,
@@ -23,7 +23,7 @@
     },
     "Oliver Kapanen": {
       "gp": 7,
-      "g": 0,
+      "g": 4,
       "a": 0
     },
     "Kirill Kaprizov": {
@@ -44,7 +44,7 @@
     "Juraj Slafkovsky": {
       "gp": 19,
       "g": 6,
-      "a": 6
+      "a": 13
     },
     "Tim Stutzle": {
       "gp": 4,
@@ -58,7 +58,7 @@
     },
     "Noah Dobson": {
       "gp": 13,
-      "g": 0,
+      "g": 1,
       "a": 1
     },
     "Brock Faber": {
@@ -74,7 +74,7 @@
     "Lane Hutson": {
       "gp": 19,
       "g": 3,
-      "a": 13
+      "a": 21
     },
     "Sebastian Aho": {
       "gp": 19,
@@ -199,11 +199,11 @@
     "David Pastrnak": {
       "gp": 6,
       "g": 3,
-      "a": 4
+      "a": 22
     },
     "Nick Suzuki": {
       "gp": 19,
-      "g": 4,
+      "g": 11,
       "a": 12
     },
     "Mats Zuccarello": {
@@ -238,8 +238,8 @@
     },
     "Morgan Geekie": {
       "gp": 6,
-      "g": 2,
-      "a": 2
+      "g": 9,
+      "a": 18
     },
     "Dylan Guenther": {
       "gp": 6,
@@ -338,7 +338,7 @@
     },
     "Valeri Nichushkin": {
       "gp": 12,
-      "g": 2,
+      "g": 3,
       "a": 2
     },
     "Jack Quinn": {
@@ -403,8 +403,8 @@
     },
     "James Hagens": {
       "gp": 3,
-      "g": 0,
-      "a": 0
+      "g": 8,
+      "a": 7
     },
     "Zach Hyman": {
       "gp": 6,
