@@ -1,6 +1,34 @@
 {
   "events": [
     {
+      "type": "ASSIST",
+      "player": "Jake Guentzel",
+      "team": "TBL",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Cale Makar",
+      "team": "COL",
+      "time": "1:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Cale Makar",
+      "team": "COL",
+      "time": "1:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Nazem Kadri",
+      "team": "COL",
+      "time": "1:00 PM ET",
+      "pool": "Andy"
+    },
+    {
       "type": "GOAL",
       "player": "Valeri Nichushkin",
       "team": "CBJ",
@@ -391,34 +419,6 @@
       "team": "COL",
       "time": "8:00 PM ET",
       "pool": "Nabeel"
-    },
-    {
-      "type": "GOAL",
-      "player": "Nazem Kadri",
-      "team": "COL",
-      "time": "8:00 PM ET",
-      "pool": "Andy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Charlie McAvoy",
-      "team": "BOS",
-      "time": "8:00 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "GOAL",
-      "player": "Gabriel Landeskog",
-      "team": "COL",
-      "time": "8:00 PM ET",
-      "pool": "Andy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Brady Tkachuk",
-      "team": "FLA",
-      "time": "7:00 PM ET",
-      "pool": "Will"
     }
   ]
 }

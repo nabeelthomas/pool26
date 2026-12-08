@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:04:54.719Z",
+  "lastUpdated": "2026-12-08T02:47:08.759Z",
   "players": {
     "Quinton Byfield": {
       "gp": 4,
@@ -99,7 +99,7 @@
     "Jake Guentzel": {
       "gp": 7,
       "g": 2,
-      "a": 6
+      "a": 19
     },
     "Roope Hintz": {
       "gp": 1,
@@ -144,7 +144,7 @@
     "Cale Makar": {
       "gp": 11,
       "g": 4,
-      "a": 1
+      "a": 23
     },
     "Shea Theodore": {
       "gp": 22,
@@ -269,7 +269,7 @@
     "Evgeni Malkin": {
       "gp": 6,
       "g": 2,
-      "a": 17
+      "a": 1
     },
     "Mikko Rantanen": {
       "gp": 6,
@@ -318,13 +318,13 @@
     },
     "Nazem Kadri": {
       "gp": 13,
-      "g": 3,
+      "g": 9,
       "a": 6
     },
     "Gabriel Landeskog": {
       "gp": 13,
       "g": 6,
-      "a": 5
+      "a": 11
     },
     "Nathan MacKinnon": {
       "gp": 13,
