@@ -1,105 +1,35 @@
 {
-  "generatedAt": "2026-12-08T23:54:30.153Z",
+  "generatedAt": "2026-12-10T03:56:08.408Z",
   "games": [
     {
-      "id": 2026020486,
-      "away": "VGK",
-      "home": "MTL",
-      "awayScore": null,
-      "homeScore": null,
+      "id": 2026020496,
+      "away": "DET",
+      "home": "NJD",
+      "awayScore": 1,
+      "homeScore": 7,
       "period": null,
-      "startUTC": "2026-12-09T00:00:00Z",
-      "status": "scheduled"
+      "startUTC": "2026-12-10T00:00:00Z",
+      "status": "final"
     },
     {
-      "id": 2026020487,
-      "away": "ANA",
-      "home": "OTT",
-      "awayScore": null,
-      "homeScore": null,
+      "id": 2026020497,
+      "away": "TOR",
+      "home": "DAL",
+      "awayScore": 0,
+      "homeScore": 3,
       "period": null,
-      "startUTC": "2026-12-09T00:00:00Z",
-      "status": "scheduled"
+      "startUTC": "2026-12-10T00:30:00Z",
+      "status": "final"
     },
     {
-      "id": 2026020488,
-      "away": "BOS",
-      "home": "FLA",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T00:00:00Z",
-      "status": "scheduled"
-    },
-    {
-      "id": 2026020490,
-      "away": "NYR",
-      "home": "CAR",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T00:00:00Z",
-      "status": "scheduled"
-    },
-    {
-      "id": 2026020492,
-      "away": "PHI",
-      "home": "WPG",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T00:00:00Z",
-      "status": "scheduled"
-    },
-    {
-      "id": 2026020489,
-      "away": "CHI",
-      "home": "PIT",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T00:30:00Z",
-      "status": "scheduled"
-    },
-    {
-      "id": 2026020491,
-      "away": "COL",
-      "home": "STL",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T01:00:00Z",
-      "status": "scheduled"
-    },
-    {
-      "id": 2026020493,
-      "away": "NSH",
-      "home": "CGY",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T01:00:00Z",
-      "status": "scheduled"
-    },
-    {
-      "id": 2026020494,
-      "away": "EDM",
-      "home": "MIN",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T01:00:00Z",
-      "status": "scheduled"
-    },
-    {
-      "id": 2026020495,
-      "away": "SEA",
-      "home": "SJS",
-      "awayScore": null,
-      "homeScore": null,
-      "period": null,
-      "startUTC": "2026-12-09T03:00:00Z",
-      "status": "scheduled"
+      "id": 2026020498,
+      "away": "SJS",
+      "home": "LAK",
+      "awayScore": 1,
+      "homeScore": 3,
+      "period": "2nd",
+      "startUTC": "2026-12-10T02:30:00Z",
+      "status": "live"
     }
   ]
 }

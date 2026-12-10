@@ -1,6 +1,55 @@
 {
   "events": [
     {
+      "type": "GOAL",
+      "player": "Artemi Panarin",
+      "team": "LAK",
+      "time": "9:30 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Mats Zuccarello",
+      "team": "LAK",
+      "time": "9:30 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "GOAL",
+      "player": "Quinton Byfield",
+      "team": "LAK",
+      "time": "9:30 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Artemi Panarin",
+      "team": "LAK",
+      "time": "9:30 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Roope Hintz",
+      "team": "DAL",
+      "time": "7:30 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Jason Robertson",
+      "team": "DAL",
+      "time": "7:30 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Mikko Rantanen",
+      "team": "DAL",
+      "time": "7:30 PM ET",
+      "pool": "Paddy"
+    },
+    {
       "type": "ASSIST",
       "player": "Jake Guentzel",
       "team": "TBL",
@@ -370,55 +419,6 @@
       "team": "DAL",
       "time": "9:40 PM ET",
       "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Mikko Rantanen",
-      "team": "DAL",
-      "time": "9:40 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Ryan Nugent-Hopkins",
-      "team": "EDM",
-      "time": "8:00 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "GOAL",
-      "player": "Josh Norris",
-      "team": "BUF",
-      "time": "8:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Ryan McLeod",
-      "team": "BUF",
-      "time": "8:00 PM ET",
-      "pool": "Andy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Josh Doan",
-      "team": "BUF",
-      "time": "8:00 PM ET",
-      "pool": "Andy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Brock Nelson",
-      "team": "COL",
-      "time": "8:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "GOAL",
-      "player": "Cale Makar",
-      "team": "COL",
-      "time": "8:00 PM ET",
-      "pool": "Nabeel"
     }
   ]
 }
