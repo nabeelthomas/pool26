@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T05:03:20.673Z",
+  "lastUpdated": "2026-12-14T04:07:32.688Z",
   "players": {
     "Quinton Byfield": {
       "gp": 4,
@@ -8,7 +8,7 @@
     },
     "Cole Caufield": {
       "gp": 19,
-      "g": 13,
+      "g": 6,
       "a": 7
     },
     "Ivan Demidov": {
@@ -33,13 +33,13 @@
     },
     "Adrian Kempe": {
       "gp": 4,
-      "g": 9,
-      "a": 15
+      "g": 1,
+      "a": 1
     },
     "Artemi Panarin": {
       "gp": 4,
       "g": 2,
-      "a": 20
+      "a": 1
     },
     "Juraj Slafkovsky": {
       "gp": 19,
@@ -69,21 +69,21 @@
     "Quinn Hughes": {
       "gp": 11,
       "g": 4,
-      "a": 29
+      "a": 11
     },
     "Lane Hutson": {
       "gp": 19,
       "g": 3,
-      "a": 26
+      "a": 13
     },
     "Sebastian Aho": {
       "gp": 19,
       "g": 5,
-      "a": 7
+      "a": 27
     },
     "Jackson Blake": {
       "gp": 19,
-      "g": 7,
+      "g": 12,
       "a": 13
     },
     "Matt Duchene": {
@@ -94,12 +94,12 @@
     "Jack Eichel": {
       "gp": 22,
       "g": 2,
-      "a": 29
+      "a": 20
     },
     "Jake Guentzel": {
       "gp": 7,
-      "g": 2,
-      "a": 6
+      "g": 16,
+      "a": 20
     },
     "Roope Hintz": {
       "gp": 1,
@@ -123,18 +123,18 @@
     },
     "Brayden Point": {
       "gp": 7,
-      "g": 1,
-      "a": 0
+      "g": 7,
+      "a": 17
     },
     "Logan Stankoven": {
       "gp": 19,
-      "g": 11,
-      "a": 5
+      "g": 12,
+      "a": 14
     },
     "Thomas Harley": {
       "gp": 6,
       "g": 0,
-      "a": 15
+      "a": 0
     },
     "Miro Heiskanen": {
       "gp": 6,
@@ -179,7 +179,7 @@
     "Tomas Hertl": {
       "gp": 22,
       "g": 5,
-      "a": 14
+      "a": 9
     },
     "Mitch Marner": {
       "gp": 22,
@@ -204,7 +204,7 @@
     "Nick Suzuki": {
       "gp": 19,
       "g": 4,
-      "a": 18
+      "a": 12
     },
     "Mats Zuccarello": {
       "gp": 8,
@@ -219,42 +219,42 @@
     "Erik Karlsson": {
       "gp": 6,
       "g": 1,
-      "a": 24
+      "a": 2
     },
     "Charlie McAvoy": {
       "gp": 6,
-      "g": 2,
-      "a": 16
+      "g": 0,
+      "a": 2
     },
     "Ivan Barbashev": {
       "gp": 22,
       "g": 6,
-      "a": 15
+      "a": 8
     },
     "Leo Carlsson": {
       "gp": 12,
-      "g": 4,
-      "a": 24
+      "g": 9,
+      "a": 25
     },
     "Morgan Geekie": {
       "gp": 6,
-      "g": 11,
-      "a": 20
+      "g": 2,
+      "a": 2
     },
     "Dylan Guenther": {
       "gp": 6,
-      "g": 9,
+      "g": 3,
       "a": 2
     },
     "Wyatt Johnston": {
       "gp": 6,
-      "g": 13,
-      "a": 21
+      "g": 4,
+      "a": 2
     },
     "Clayton Keller": {
       "gp": 6,
       "g": 1,
-      "a": 28
+      "a": 4
     },
     "Travis Konecny": {
       "gp": 10,
@@ -273,23 +273,23 @@
     },
     "Mikko Rantanen": {
       "gp": 6,
-      "g": 16,
-      "a": 25
+      "g": 1,
+      "a": 6
     },
     "Jason Robertson": {
       "gp": 6,
-      "g": 17,
-      "a": 23
+      "g": 5,
+      "a": 3
     },
     "Bryan Rust": {
       "gp": 6,
       "g": 1,
-      "a": 4
+      "a": 1
     },
     "Nick Schmaltz": {
       "gp": 6,
       "g": 1,
-      "a": 13
+      "a": 3
     },
     "Vladimir Tarasenko": {
       "gp": 11,
@@ -308,8 +308,8 @@
     },
     "Cutter Gauthier": {
       "gp": 12,
-      "g": 27,
-      "a": 8
+      "g": 28,
+      "a": 13
     },
     "Pontus Holmberg": {
       "gp": 0,
@@ -348,8 +348,8 @@
     },
     "Tage Thompson": {
       "gp": 13,
-      "g": 19,
-      "a": 16
+      "g": 5,
+      "a": 10
     },
     "Alex Tuch": {
       "gp": 13,
@@ -369,7 +369,7 @@
     "Rasmus Dahlin": {
       "gp": 13,
       "g": 4,
-      "a": 16
+      "a": 10
     },
     "Devon Toews": {
       "gp": 13,
@@ -404,7 +404,7 @@
     "James Hagens": {
       "gp": 3,
       "g": 0,
-      "a": 9
+      "a": 0
     },
     "Zach Hyman": {
       "gp": 6,
@@ -419,12 +419,12 @@
     "Connor McDavid": {
       "gp": 6,
       "g": 1,
-      "a": 53
+      "a": 5
     },
     "Josh Norris": {
       "gp": 10,
       "g": 1,
-      "a": 4
+      "a": 2
     },
     "Corey Perry": {
       "gp": 7,
@@ -433,23 +433,23 @@
     },
     "Mark Stone": {
       "gp": 17,
-      "g": 13,
-      "a": 16
+      "g": 7,
+      "a": 5
     },
     "Andrei Svechnikov": {
       "gp": 19,
       "g": 6,
-      "a": 5
+      "a": 12
     },
     "Evan Bouchard": {
       "gp": 6,
       "g": 1,
-      "a": 38
+      "a": 6
     },
     "Darren Raddysh": {
       "gp": 7,
       "g": 1,
-      "a": 21
+      "a": 1
     }
   }
 }
