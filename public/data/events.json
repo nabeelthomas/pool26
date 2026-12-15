@@ -2,6 +2,111 @@
   "events": [
     {
       "type": "GOAL",
+      "player": "Dylan Guenther",
+      "team": "UTA",
+      "time": "9:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Artturi Lehkonen",
+      "team": "COL",
+      "time": "9:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Brock Nelson",
+      "team": "COL",
+      "time": "9:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Cale Makar",
+      "team": "COL",
+      "time": "9:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Devon Toews",
+      "team": "COL",
+      "time": "9:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Dylan Guenther",
+      "team": "UTA",
+      "time": "9:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Oliver Kapanen",
+      "team": "MTL",
+      "time": "7:30 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "GOAL",
+      "player": "Juraj Slafkovský",
+      "team": "MTL",
+      "time": "7:30 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Juraj Slafkovský",
+      "team": "MTL",
+      "time": "7:30 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Leon Draisaitl",
+      "team": "EDM",
+      "time": "7:30 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "GOAL",
+      "player": "Connor McDavid",
+      "team": "EDM",
+      "time": "7:30 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "GOAL",
+      "player": "Noah Dobson",
+      "team": "MTL",
+      "time": "7:30 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "GOAL",
+      "player": "Jack Quinn",
+      "team": "BUF",
+      "time": "2:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Tim Stützle",
+      "team": "OTT",
+      "time": "2:00 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "GOAL",
+      "player": "Rasmus Dahlin",
+      "team": "BUF",
+      "time": "2:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
       "player": "Brayden Point",
       "team": "TBL",
       "time": "8:00 PM ET",
@@ -314,111 +419,6 @@
       "team": "CAR",
       "time": "7:00 PM ET",
       "pool": "Nabeel"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Jackson Blake",
-      "team": "CAR",
-      "time": "7:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "GOAL",
-      "player": "Andrei Svechnikov",
-      "team": "CAR",
-      "time": "7:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Vladimir Tarasenko",
-      "team": "NYR",
-      "time": "7:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Nick Schmaltz",
-      "team": "UTA",
-      "time": "9:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Dylan Guenther",
-      "team": "UTA",
-      "time": "9:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Matt Boldy",
-      "team": "MIN",
-      "time": "7:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "GOAL",
-      "player": "Kirill Kaprizov",
-      "team": "MIN",
-      "time": "7:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Valeri Nichushkin",
-      "team": "CBJ",
-      "time": "7:00 PM ET",
-      "pool": "Andy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Morgan Geekie",
-      "team": "BOS",
-      "time": "7:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Morgan Geekie",
-      "team": "BOS",
-      "time": "7:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Dylan Cozens",
-      "team": "OTT",
-      "time": "7:00 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Mark Stone",
-      "team": "VGK",
-      "time": "7:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "GOAL",
-      "player": "Ivan Barbashev",
-      "team": "VGK",
-      "time": "7:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Lane Hutson",
-      "team": "MTL",
-      "time": "7:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "GOAL",
-      "player": "Juraj Slafkovský",
-      "team": "MTL",
-      "time": "7:00 PM ET",
-      "pool": "Will"
     }
   ]
 }
