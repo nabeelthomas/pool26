@@ -1,6 +1,209 @@
 {
   "events": [
     {
+      "type": "ASSIST",
+      "player": "Roope Hintz",
+      "team": "DAL",
+      "time": "9:30 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Mikko Rantanen",
+      "team": "DAL",
+      "time": "9:30 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Clayton Keller",
+      "team": "UTA",
+      "time": "9:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Nick Schmaltz",
+      "team": "UTA",
+      "time": "9:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Quinn Hughes",
+      "team": "MIN",
+      "time": "8:00 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Matt Boldy",
+      "team": "MIN",
+      "time": "8:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "GOAL",
+      "player": "Jackson Blake",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Sebastian Aho",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Seth Jarvis",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Logan Stankoven",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Jackson Blake",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "GOAL",
+      "player": "Logan Stankoven",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Nabeel"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Valeri Nichushkin",
+      "team": "CBJ",
+      "time": "7:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Nikolaj Ehlers",
+      "team": "CAR",
+      "time": "7:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Evgeni Malkin",
+      "team": "PIT",
+      "time": "7:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Anthony Cirelli",
+      "team": "TBL",
+      "time": "7:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Sidney Crosby",
+      "team": "PIT",
+      "time": "7:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "GOAL",
+      "player": "Erik Karlsson",
+      "team": "PIT",
+      "time": "7:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Erik Karlsson",
+      "team": "PIT",
+      "time": "7:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "GOAL",
+      "player": "Bryan Rust",
+      "team": "PIT",
+      "time": "7:00 PM ET",
+      "pool": "Paddy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Rasmus Dahlin",
+      "team": "BUF",
+      "time": "7:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Tage Thompson",
+      "team": "BUF",
+      "time": "7:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Jack Quinn",
+      "team": "BUF",
+      "time": "7:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Jason Zucker",
+      "team": "BUF",
+      "time": "7:00 PM ET",
+      "pool": "Andy"
+    },
+    {
+      "type": "GOAL",
+      "player": "Josh Norris",
+      "team": "BUF",
+      "time": "7:00 PM ET",
+      "pool": "Cam"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Charlie McAvoy",
+      "team": "BOS",
+      "time": "7:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "GOAL",
+      "player": "Charlie McAvoy",
+      "team": "BOS",
+      "time": "7:00 PM ET",
+      "pool": "Reiner"
+    },
+    {
+      "type": "GOAL",
+      "player": "Brady Tkachuk",
+      "team": "FLA",
+      "time": "7:00 PM ET",
+      "pool": "Will"
+    },
+    {
+      "type": "ASSIST",
+      "player": "Brady Tkachuk",
+      "team": "FLA",
+      "time": "7:00 PM ET",
+      "pool": "Will"
+    },
+    {
       "type": "GOAL",
       "player": "Dylan Guenther",
       "team": "UTA",
@@ -216,209 +419,6 @@
       "team": "DAL",
       "time": "8:00 PM ET",
       "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Mikko Rantanen",
-      "team": "DAL",
-      "time": "8:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Thomas Harley",
-      "team": "DAL",
-      "time": "8:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Nick Schmaltz",
-      "team": "UTA",
-      "time": "7:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Dylan Guenther",
-      "team": "UTA",
-      "time": "7:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Evan Bouchard",
-      "team": "EDM",
-      "time": "7:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "GOAL",
-      "player": "Ryan Nugent-Hopkins",
-      "team": "EDM",
-      "time": "7:00 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Darren Raddysh",
-      "team": "TOR",
-      "time": "7:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Jack Eichel",
-      "team": "VGK",
-      "time": "7:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "GOAL",
-      "player": "Mark Stone",
-      "team": "VGK",
-      "time": "7:00 PM ET",
-      "pool": "Cam"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Ivan Barbashev",
-      "team": "VGK",
-      "time": "7:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Tage Thompson",
-      "team": "BUF",
-      "time": "7:00 PM ET",
-      "pool": "Andy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Tage Thompson",
-      "team": "BUF",
-      "time": "7:00 PM ET",
-      "pool": "Andy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Joel Eriksson Ek",
-      "team": "MIN",
-      "time": "3:30 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "GOAL",
-      "player": "Sidney Crosby",
-      "team": "PIT",
-      "time": "3:30 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Bryan Rust",
-      "team": "PIT",
-      "time": "3:30 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Oliver Kapanen",
-      "team": "MTL",
-      "time": "1:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Lane Hutson",
-      "team": "MTL",
-      "time": "1:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "GOAL",
-      "player": "Juraj Slafkovský",
-      "team": "MTL",
-      "time": "1:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Nick Suzuki",
-      "team": "MTL",
-      "time": "1:00 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "GOAL",
-      "player": "Cole Caufield",
-      "team": "MTL",
-      "time": "1:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "GOAL",
-      "player": "Morgan Geekie",
-      "team": "BOS",
-      "time": "1:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Morgan Geekie",
-      "team": "BOS",
-      "time": "1:00 PM ET",
-      "pool": "Paddy"
-    },
-    {
-      "type": "GOAL",
-      "player": "Charlie McAvoy",
-      "team": "BOS",
-      "time": "1:00 PM ET",
-      "pool": "Reiner"
-    },
-    {
-      "type": "GOAL",
-      "player": "Artemi Panarin",
-      "team": "LAK",
-      "time": "10:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Artemi Panarin",
-      "team": "LAK",
-      "time": "10:00 PM ET",
-      "pool": "Will"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Seth Jarvis",
-      "team": "CAR",
-      "time": "7:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "GOAL",
-      "player": "Sebastian Aho",
-      "team": "CAR",
-      "time": "7:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "ASSIST",
-      "player": "Sebastian Aho",
-      "team": "CAR",
-      "time": "7:00 PM ET",
-      "pool": "Nabeel"
-    },
-    {
-      "type": "GOAL",
-      "player": "Seth Jarvis",
-      "team": "CAR",
-      "time": "7:00 PM ET",
-      "pool": "Nabeel"
     }
   ]
 }
